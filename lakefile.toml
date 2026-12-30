@@ -1,0 +1,10 @@
+name = "lasthand-formal"
+defaultTargets = ["Lasthand", "check"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Lasthand"
+
+[[lean_exe]]
+name = "check"
+root = "Check"
